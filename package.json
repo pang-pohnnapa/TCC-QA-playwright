@@ -1,0 +1,21 @@
+{
+  "name": "tcc-qa-playwright",
+  "version": "1.0.0",
+  "description": "Playwright UI automation for SauceDemo - TCC QA Automation take-home assignment",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:login": "playwright test tests/login.spec.ts",
+    "test:cart": "playwright test tests/cart.spec.ts",
+    "test:checkout": "playwright test tests/checkout.spec.ts",
+    "test:smoke": "playwright test --grep @smoke",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.9.0"
+  }
+}
